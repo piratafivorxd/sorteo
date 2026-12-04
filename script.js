@@ -1,9 +1,10 @@
 const canvas = document.getElementById('wheelCanvas');
 const ctx = canvas.getContext('2d');
 //const participants = [  "DORIS","EVELYN","CARMYN","JULIA","KENYI","ALEJANDRA","AGUSTINA","JUANCHO"];
-const participants = [ "JOSUE","MARLON","NELY","MARTA","REYNA","MARIA","AGUSTINA","CARMYN","KEY","SOLE","WILY","EVELYN","KENYI","CRISTHIAM","BRISA"];
+//const participants = [ "JOSUE","MARLON","NELY","MARTA","REYNA","MARIA","AGUSTINA","CARMYN","KEY","SOLE","WILY","EVELYN","KENYI","CRISTHIAM","BRISA"];
+const participants = [ "GUADALUPE","MELLIZA"];
 
-const winners = [ "CRISTHIAN","CARMYN","KENYI" ];
+const winners = [ "MELLIZA","GUADALUPE","MELLIZA" ];
 let spinCount = 0;
 let isSpinning = false;
 
